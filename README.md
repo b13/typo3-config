@@ -149,9 +149,9 @@ The package is licensed under GPL v2+, same as the TYPO3 Core. For details see t
 ## Credits
 
 TYPO3 Config was created by Achim Fritz and Benni Mack and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=typo3_config&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=typo3-config), Stuttgart, Germany.
 
-[Find more TYPO3 packages we have developed](https://b13.com/typo3-extensions?utm_source=typo3_config&utm_medium=readme)
+[Find more TYPO3 packages we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=typo3-config)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
